@@ -1,0 +1,9 @@
+data/
+results/
+*.fastq
+*.bam
+*.sam
+*.vcf
+*.pt
+__pycache__/
+.env
