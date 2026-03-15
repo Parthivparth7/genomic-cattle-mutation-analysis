@@ -7,3 +7,9 @@ results/
 *.pt
 __pycache__/
 .env
+data/raw_fastq/
+results/
+*.bam
+*.sam
+*.fastq
+*.vcf
